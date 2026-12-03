@@ -20,6 +20,12 @@ All pages are listed; easyVerein checks your permissions when you open one.
 - Enter opens the entry, Cmd+Enter opens the linked record, Cmd+Shift+C copies the link.
 - Recently opened entries show first. Ctrl+X removes one, Ctrl+Shift+X clears the list.
 
+## Release
+
+1. Add a section at the top of `CHANGELOG.md`: `## [x.y.z] - {PR_MERGE_DATE}` with `### Added`, `### Changed`, `### Fixed` or `### Removed` and one `- ` line per change, written for users. Raycast fills in the date when the store PR is merged.
+2. Publish to the Raycast Store as before.
+3. Push the tag `vx.y.z`. The `GitHub Release` workflow creates the GitHub release with the notes of that version, and easyVerein shows them in its public changelog.
+
 ---
 
 [easyVerein](https://easyverein.com) is a product of [SD Software-Design GmbH](https://software-design.de) · [MIT License](LICENSE)
