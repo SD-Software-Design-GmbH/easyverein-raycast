@@ -56,7 +56,7 @@ const ICONS: Record<string, Icon> = {
   "fa-vote-yea": Icon.CheckCircle,
 };
 
-/** Maps a FontAwesome class of the core to a Raycast icon. */
+/** Maps a FontAwesome class from easyVerein to a Raycast icon. */
 export function toIcon(faClass: string | null | undefined): Icon {
   return (faClass && ICONS[faClass]) || Icon.Link;
 }

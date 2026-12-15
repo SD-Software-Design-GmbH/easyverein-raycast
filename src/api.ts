@@ -1,4 +1,4 @@
-import { environment, getPreferenceValues, LocalStorage } from "@raycast/api";
+import { getPreferenceValues, LocalStorage } from "@raycast/api";
 import { hashKey, needsRenewal, pickKey, renewedKeyValue } from "./shared/apiKey";
 
 export interface SearchResult {
@@ -19,9 +19,8 @@ export class ApiError extends Error {
   }
 }
 
-/** Returns the base URL: the local core while developing the extension, otherwise easyverein.com. */
 export function getBaseUrl(): string {
-  return environment.isDevelopment ? "http://localhost:8000" : "https://easyverein.com";
+  return "https://easyverein.com";
 }
 
 const RENEWED_KEY = "apiKey:renewed";
