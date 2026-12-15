@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { ENTITY_TYPES, matchScopePrefix, REGISTRY_ITEMS } from "./registry";
+import { ENTITY_TYPES, REGISTRY_ITEMS } from "../registry";
+import { matchScopePrefix } from "./registry";
 
 describe("matchScopePrefix", () => {
   it("restricts the query to the type of a known alias, case-insensitive", () => {
